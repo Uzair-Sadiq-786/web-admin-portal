@@ -1,0 +1,8 @@
+<style>
+.stApp {background: linear-gradient(135deg,#071521 0%,#0b1f2d 55%,#102b34 100%); color:#f4f8fa;}
+[data-testid="stSidebar"] {background:#091923; border-right:1px solid #1e3c48;}
+h1,h2,h3 {color:#f5fbff;}
+[data-testid="stMetric"] {background:linear-gradient(145deg,#102d39,#153c43); padding:18px; border:1px solid #24515a; border-radius:16px;}
+.stButton>button, .stDownloadButton>button {border-radius:10px; border:1px solid #26b982; background:#147d61; color:white; font-weight:600;}
+.stButton>button:hover, .stDownloadButton>button:hover {background:#1b9b75; color:white; border-color:#55dca8;}
+</style>
